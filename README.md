@@ -11,6 +11,9 @@ The grabber supports:
 - NV12 output via `--nv12`
 - Optional GPU-accelerated transform (if compiled with EGL/GLES)
 
+Show-off:  
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/gRD7YdvcUWA/0.jpg)](http://www.youtube.com/watch?v=gRD7YdvcUWA)
+
 ## How to build
 This project uses CMake and pkg-config.
 
